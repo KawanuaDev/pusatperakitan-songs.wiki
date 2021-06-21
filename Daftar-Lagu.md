@@ -1,5 +1,3 @@
-# Daftar Lagu
-
 Berikut ini adalah rincian daftar lirik lagu rohani kristen yang ada pada rilis terakhir.
 
 1. Glory Glory Haleluyah
