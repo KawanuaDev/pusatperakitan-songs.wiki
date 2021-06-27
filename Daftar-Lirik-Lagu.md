@@ -41,3 +41,7 @@ Berikut ini adalah rincian daftar lirik lagu rohani kristen yang ada pada rilis 
 1. Apapun Yang Terjadi
 1. Bagi Tuhan Tak Ada Yang Mustahil
 1. Bapa Kau Setia
+1. Saat Ku Menyembah-Mu
+1. Bekerjalah Bekerjalah
+1. Lebih Dari Pemenang
+1. Peganglah Tanganku Roh Kudus
